@@ -1,31 +1,23 @@
-# McKenzie Customs
+# McKenzie Customs — Web Design Studio
 
-Website for McKenzie Customs — custom laser engraving and 3D printing, based in Spartanburg, South Carolina.
+McKenzie Customs creates high-quality, responsive websites and pages for businesses.
 
-Plain HTML/CSS/JS, no build step required. Pages: `index.html`, `gallery.html`, `services.html`, `about.html`, `contact.html`.
+## What we do
+- Custom business websites
+- Landing pages
+- Website redesigns and front-end refreshes
+- Responsive layouts and polished user experiences
 
-## Preview locally
+## What we don't do
+Our work focuses on front-end website design and pages. We do not provide backend development, databases, server administration, or hosting infrastructure.
 
-Open `index.html` directly in a browser, or run a quick local server from this folder:
+## Project structure
+- `index.html` — complete responsive one-page website
+- `about.html`, `services.html`, `contact.html` — compatibility redirects into the matching sections of the homepage
+- `CNAME` — existing custom-domain configuration (preserved)
 
-```
-python3 -m http.server 8000
-```
+## Run locally
+Open `index.html` in a modern browser. The site uses plain HTML, CSS, and JavaScript with no build step or backend.
 
-Then visit `http://localhost:8000`.
-
-## Replace the placeholder content
-
-- **Logo**: swap `images/logo.svg` for your real logo (drop in a file and update the `src="images/logo.svg"` references in each page's `<header>` and `<footer>`).
-- **Photos**: each placeholder graphic in `images/` (`hero.svg`, `about.svg`, `gallery-1.svg` through `gallery-8.svg`) has a matching `<img src="...">` in the HTML — replace the file and update the `src`/`alt` text with real photos of your work.
-- **Contact info**: update the phone, email, and address in `contact.html` (and the footer on every page).
-- **Contact form**: the form on `contact.html` posts to Formspree. Sign up free at [formspree.io](https://formspree.io), create a form, and replace the `action="https://formspree.io/f/your-form-id"` URL with your own.
-- **Map**: the embedded map on `contact.html` currently points to "Spartanburg, SC" generally — update the `src` query in the `<iframe>` with your exact address once you have a shop location to show.
-- **Social links**: the Facebook/Instagram/Etsy icons in `contact.html` link to `#` — update `href` with your real profile URLs.
-
-## Deploy to GitHub Pages
-
-1. Push this repo to GitHub (if not already).
-2. In the repo, go to **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to `Deploy from a branch`, branch `main`, folder `/ (root)`.
-4. Save — your site will be live at `https://<username>.github.io/<repo-name>/` within a minute or two.
+## Before publishing
+The contact form is currently a front-end demo and does not send or store submissions. Connect a form provider or email workflow before relying on it for customer inquiries.
