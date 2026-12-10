@@ -19,5 +19,5 @@ Our work focuses on front-end website design and pages. We do not provide backen
 ## Run locally
 Open `index.html` in a modern browser. The site uses plain HTML, CSS, and JavaScript with no build step or backend.
 
-## Before publishing
-The contact form is currently a front-end demo and does not send or store submissions. Connect a form provider or email workflow before relying on it for customer inquiries.
+## Contact form
+The contact form submits to FormSubmit's AJAX endpoint and sends inquiries to `jwilliam6000@gmail.com`. The recipient must complete FormSubmit's one-time email activation before submissions can be delivered. The page displays a success message only when FormSubmit explicitly reports success; otherwise it shows an error and the direct email address.
