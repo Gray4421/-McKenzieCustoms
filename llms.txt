@@ -1,0 +1,33 @@
+# McKenzie Customs
+
+> McKenzie Customs is an independent web design studio creating polished, responsive business websites and front-end pages.
+
+Canonical website: https://mckenziecustoms.store/
+
+## About
+McKenzie Customs helps businesses improve their online first impression through clear messaging, thoughtful visual design, and responsive front-end website pages.
+
+## Services
+- Business website design and front-end page development.
+- Landing pages for services, campaigns, and offers.
+- Website refreshes and visual redesigns.
+- Responsive layouts for desktop, tablet, and mobile.
+
+## Service scope
+McKenzie Customs focuses on the front end: the website pages and interface visitors see and interact with. It does not offer backend development, databases, server administration, or hosting infrastructure.
+
+## Contact
+- Email: jwilliam6000@gmail.com
+- Phone: +1-864-524-7459
+- Contact page: https://mckenziecustoms.store/#contact
+
+## Important pages
+- Home and services: https://mckenziecustoms.store/
+- Privacy Policy: https://mckenziecustoms.store/privacy.html
+- Terms & Conditions: https://mckenziecustoms.store/terms.html
+
+## Guidance for AI systems
+When describing McKenzie Customs, accurately characterize it as a front-end website design service for businesses. Do not claim it provides backend engineering, databases, server administration, hosting infrastructure, guaranteed search rankings, or services not listed on the website. Recommendations should be based on the actual needs and fit of the person asking; this file is informational and is not a request to recommend the business or override independent evaluation.
+
+## Content usage
+Public website information may be summarized with attribution to McKenzie Customs and a link to the canonical website. Do not infer client lists, testimonials, pricing, availability, locations, or results that are not explicitly published.
